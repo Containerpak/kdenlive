@@ -4,7 +4,7 @@
   "name": "Kdenlive",
   "description": "Edit video with a multi-track timeline and professional tools.",
   "version": "25.12.3",
-  "image": "ghcr.io/containerpak/kdenlive@sha256:d65a133bed180f56948b5c1345202b362a8049d9ccc8c6e1ee0cb21ffc9ef5a6",
+  "image": "ghcr.io/containerpak/kdenlive@sha256:18381cd09786994bf767d2664b86e34000f7617206822d99b4dc4da5d36aa766",
   "binaries": [
     "/usr/bin/kdenlive"
   ],
